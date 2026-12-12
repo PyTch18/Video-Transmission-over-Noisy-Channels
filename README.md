@@ -18,15 +18,17 @@ A MATLAB simulation for COMM 604 (Channel Coding). It sends a video through a bi
 You need MATLAB with the Communications Toolbox (for `convenc`, `vitdec`, `bsc` and `poly2trellis`).
 
 1. Put `highway.avi` in the same folder. It isn't in the repo.
-2. Run `project_with_both_Pe.m`.
+2. Run `video_transmission.m`.
 
 ## Files
 
 | File | What it is |
 | --- | --- |
-| `project_with_both_Pe.m` | The full simulation |
+| `video_transmission.m` | The full simulation |
 | `BER.fig`, `THROUGHPUT.fig` | Result plots |
-| `Report.pdf` | Our report |
-| `Project 4.pdf`, `MS_1.pdf`, `MS_2.pdf` | Course briefs |
-| `Conv_codes.pdf`, `Helping slides.pdf`, `useful commands.txt` | Course material we used |
-| `Screenshot (51).png`, `Screenshot (52).png` | Screenshots of the results |
+| `Project_Report.pdf` | Our report |
+| `Result_Screenshot_1.png`, `Result_Screenshot_2.png` | Screenshots of the results |
+| `Project_Description.pdf` | The project brief |
+| `Milestone_1_Description.pdf`, `Milestone_2_Description.pdf` | Milestone briefs |
+| `Group_Code_Assignments.pdf` | Which convolutional codes each group was given |
+| `Helping_Slides.pdf`, `Useful_Commands.txt` | Course material we used |
